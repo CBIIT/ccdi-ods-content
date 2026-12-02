@@ -10,10 +10,20 @@ Past issues of the monthly Office of Data Sharing (ODS) newsletter, ODS Connect,
 
 ## 2026
 
+### November 2026
+
+- [Today! NCI ODS Fourth Annual Data Sharing Symposium](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-11-05_Today_NCI_ODS_Fourth_Annual_Data_Sharing_Symposium.pdf)
+
+### October 2026
+
+- [October 13: Office Hours for Childhood, Adolescent and Young Adult Cancer Data Innovation Challenge](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-10-08_October_13_Office_Hours_for_Childhood_Adolescent_and_Young_Adult_Cancer_Data_Innovation_Challenge.pdf)
+- [November 9: Upcoming Office Hour for Childhood, Adolescent and Young Adult Cancer Data Innovation Challenge](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-10-22_11_9_Upcoming_Office_Hour_Childhood_Adolescent_and_Young_Adult_Cancer_Data_Innovation_Challenge.pdf)
+
 ### September 2026
 
 - [Peek Behind the Curtain: How ODS Makes Cancer Data More Useful for Research](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-09-03_Peek_Behind_the_Curtain_How_ODS_Makes_Cancer_Data_More_Useful_for_Research.pdf)
 - [Sustainable Community-Wide Model to Enhance Cancer Data Usage and Utility](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-09-17_Sustainable_Community-Wide_Model_to_Enhance_Cancer_Data_Usage_and_Utility.pdf)
+- [NCI Office of Data Sharing Impact Prize: Deadline Extended to October 19](https://cbiit.github.io/ccdi-ods-content/pages/documents/ods-newsletters/2026/2026-09-29_NCI_Office_of_Data_Sharing_Impact_Prize_DEADLINE_EXTENDED_TO_OCT_19TH.pdf)
 
 ### August 2026
 
@@ -220,4 +230,4 @@ Past issues of the monthly Office of Data Sharing (ODS) newsletter, ODS Connect,
 
 ---
 
-**Updated:** September 25, 2026
+**Updated:** December 2, 2026
